@@ -1,0 +1,150 @@
+{
+  "before": [
+    {
+      "id": "llms-txt-exists",
+      "layer": "Discovery",
+      "label": "llms.txt exists",
+      "points": 10,
+      "earned": 0,
+      "detail": "/llms.txt returns 404."
+    },
+    {
+      "id": "sitemap-key-pages",
+      "layer": "Discovery",
+      "label": "Sitemap lists the key pages",
+      "points": 10,
+      "earned": 0,
+      "detail": "/sitemap.xml returns 404."
+    },
+    {
+      "id": "robots-allows-agents",
+      "layer": "Access",
+      "label": "robots.txt allows agents",
+      "points": 5,
+      "earned": 0,
+      "detail": "/robots.txt returns 404."
+    },
+    {
+      "id": "org-structured-data",
+      "layer": "Identity",
+      "label": "Organization structured data",
+      "points": 10,
+      "earned": 0,
+      "detail": "No JSON-LD on the homepage."
+    },
+    {
+      "id": "openapi-spec",
+      "layer": "Integration",
+      "label": "OpenAPI spec published and linked",
+      "points": 10,
+      "earned": 0,
+      "detail": "No OpenAPI document."
+    },
+    {
+      "id": "machine-readable-pricing",
+      "layer": "Integration",
+      "label": "Prices in structured data",
+      "points": 5,
+      "earned": 0,
+      "detail": "No Offer markup on /pricing."
+    },
+    {
+      "id": "primary-actions-are-links",
+      "layer": "In-agent experience",
+      "label": "Main actions are real links",
+      "points": 20,
+      "earned": 13,
+      "detail": "No <a href> for signup on the homepage (signup is a <div onclick>)."
+    },
+    {
+      "id": "content-without-js",
+      "layer": "In-agent experience",
+      "label": "Key content present without JavaScript",
+      "points": 20,
+      "earned": 0,
+      "detail": "Monthly prices only appear after a JavaScript toggle."
+    },
+    {
+      "id": "descriptive-link-text",
+      "layer": "In-agent experience",
+      "label": "Descriptive link text",
+      "points": 10,
+      "earned": 8,
+      "detail": "3 of 17 homepage links say things like \"Learn more\"."
+    }
+  ],
+  "after": [
+    {
+      "id": "llms-txt-exists",
+      "layer": "Discovery",
+      "label": "llms.txt exists",
+      "points": 10,
+      "earned": 10,
+      "detail": "/llms.txt lists pricing, signup and API docs."
+    },
+    {
+      "id": "sitemap-key-pages",
+      "layer": "Discovery",
+      "label": "Sitemap lists the key pages",
+      "points": 10,
+      "earned": 10,
+      "detail": "3 of 3 key pages listed."
+    },
+    {
+      "id": "robots-allows-agents",
+      "layer": "Access",
+      "label": "robots.txt allows agents",
+      "points": 5,
+      "earned": 5,
+      "detail": "Allows all user agents."
+    },
+    {
+      "id": "org-structured-data",
+      "layer": "Identity",
+      "label": "Organization structured data",
+      "points": 10,
+      "earned": 10,
+      "detail": "JSON-LD Organization on the homepage."
+    },
+    {
+      "id": "openapi-spec",
+      "layer": "Integration",
+      "label": "OpenAPI spec published and linked",
+      "points": 10,
+      "earned": 10,
+      "detail": "/openapi.json parses and is linked from the API reference."
+    },
+    {
+      "id": "machine-readable-pricing",
+      "layer": "Integration",
+      "label": "Prices in structured data",
+      "points": 5,
+      "earned": 5,
+      "detail": "JSON-LD Offer per plan, monthly price."
+    },
+    {
+      "id": "primary-actions-are-links",
+      "layer": "In-agent experience",
+      "label": "Main actions are real links",
+      "points": 20,
+      "earned": 20,
+      "detail": "Pricing, signup and API docs are <a href> links on the homepage."
+    },
+    {
+      "id": "content-without-js",
+      "layer": "In-agent experience",
+      "label": "Key content present without JavaScript",
+      "points": 20,
+      "earned": 20,
+      "detail": "Monthly prices are in the server HTML."
+    },
+    {
+      "id": "descriptive-link-text",
+      "layer": "In-agent experience",
+      "label": "Descriptive link text",
+      "points": 10,
+      "earned": 10,
+      "detail": "0 of 24 homepage links say things like \"Learn more\"."
+    }
+  ]
+}

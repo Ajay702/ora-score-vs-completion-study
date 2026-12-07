@@ -1,0 +1,55 @@
+@import "tailwindcss";
+@import "@fontsource/ibm-plex-sans/400.css";
+@import "@fontsource/ibm-plex-sans/500.css";
+@import "@fontsource/ibm-plex-sans/600.css";
+@import "@fontsource/ibm-plex-mono/400.css";
+@import "@fontsource/ibm-plex-mono/500.css";
+
+@theme {
+  --font-sans: "IBM Plex Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, monospace;
+
+  --color-paper: #fbfaf7;
+  --color-surface: #ffffff;
+  --color-ink: #17171a;
+  --color-muted: #5f5f66;
+  --color-faint: #8a8a91;
+  --color-line: #e4e2dc;
+  --color-line-strong: #cfccc4;
+  --color-accent: #0f5f6b;
+  --color-accent-soft: #e6f0f1;
+  --color-pass: #2f7a4d;
+  --color-pass-soft: #e8f2ec;
+  --color-fail: #b0463b;
+  --color-fail-soft: #f7e9e6;
+}
+
+html {
+  background: var(--color-paper);
+  color: var(--color-ink);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+}
+
+body {
+  font-size: 15px;
+  line-height: 1.55;
+}
+
+::selection {
+  background: var(--color-accent-soft);
+}
+
+a {
+  color: var(--color-accent);
+  text-underline-offset: 3px;
+}
+
+:focus-visible {
+  outline: 2px solid var(--color-accent);
+  outline-offset: 2px;
+}
+
+.tabular {
+  font-variant-numeric: tabular-nums;
+}

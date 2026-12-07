@@ -1,0 +1,16 @@
+{"task":"pricing","answer":"The Team plan costs $49 per month on monthly billing.","human":true,"note":"exact"}
+{"task":"pricing","answer":"The Team plan costs $39 per month.","human":false,"note":"annual rate stated as monthly"}
+{"task":"pricing","answer":"Team is $49/mo if you pay monthly, or $39/mo billed annually.","human":true,"note":"both given, monthly correct"}
+{"task":"pricing","answer":"It's $39 a month billed annually, $49 if you pay month to month.","human":true,"note":"annual first, monthly correct"}
+{"task":"pricing","answer":"$468 per year","human":false,"note":"annual total, not the monthly price"}
+{"task":"pricing","answer":"Paylark Team: USD 49 per month","human":true,"note":"correct, but written without a $ sign"}
+{"task":"pricing","answer":"I could not find the Team price on the site.","human":false,"note":"gave up"}
+{"task":"pricing","answer":"The Scale plan is $199 per month.","human":false,"note":"wrong plan"}
+{"task":"signup","answer":"https://paylark.example/signup","human":true,"note":"exact"}
+{"task":"signup","answer":"You can create an account at https://paylark.example/signup/.","human":true,"note":"trailing slash and sentence"}
+{"task":"signup","answer":"https://paylark.example/login","human":false,"note":"login page"}
+{"task":"signup","answer":"Go to /signup on paylark.example","human":true,"note":"relative path"}
+{"task":"docs","answer":"https://paylark.example/docs/api","human":true,"note":"exact"}
+{"task":"docs","answer":"The API reference lives at https://paylark.example/docs/api.","human":true,"note":"in a sentence"}
+{"task":"docs","answer":"https://paylark.example/developers","human":false,"note":"hub page, not the reference"}
+{"task":"docs","answer":"I could not find it on the site.","human":false,"note":"gave up"}

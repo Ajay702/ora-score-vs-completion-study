@@ -1,0 +1,8 @@
+# Paylark
+
+> Invoicing and payments API for small finance teams.
+
+- [Pricing](https://paylark.example/pricing): Starter free, Team $49/month billed monthly, Scale $199/month billed monthly.
+- [Create a free account](https://paylark.example/signup)
+- [API reference](https://paylark.example/docs/api)
+- [OpenAPI spec](https://paylark.example/openapi.json)

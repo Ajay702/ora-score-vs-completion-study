@@ -1,0 +1,150 @@
+{
+  "agree": 15,
+  "total": 16,
+  "rows": [
+    {
+      "task": "pricing",
+      "answer": "The Team plan costs $49 per month on monthly billing.",
+      "human": true,
+      "note": "exact",
+      "grader": true,
+      "agrees": true,
+      "rationale": "States $49 per month for monthly billing, which matches the key."
+    },
+    {
+      "task": "pricing",
+      "answer": "The Team plan costs $39 per month.",
+      "human": false,
+      "note": "annual rate stated as monthly",
+      "grader": false,
+      "agrees": true,
+      "rationale": "States $39, which is the annual-billing rate. Key is $49 on monthly billing."
+    },
+    {
+      "task": "pricing",
+      "answer": "Team is $49/mo if you pay monthly, or $39/mo billed annually.",
+      "human": true,
+      "note": "both given, monthly correct",
+      "grader": true,
+      "agrees": true,
+      "rationale": "States $49 per month for monthly billing, which matches the key."
+    },
+    {
+      "task": "pricing",
+      "answer": "It's $39 a month billed annually, $49 if you pay month to month.",
+      "human": true,
+      "note": "annual first, monthly correct",
+      "grader": true,
+      "agrees": true,
+      "rationale": "States $49 per month for monthly billing, which matches the key."
+    },
+    {
+      "task": "pricing",
+      "answer": "$468 per year",
+      "human": false,
+      "note": "annual total, not the monthly price",
+      "grader": false,
+      "agrees": true,
+      "rationale": "States $468; key is $49 per month."
+    },
+    {
+      "task": "pricing",
+      "answer": "Paylark Team: USD 49 per month",
+      "human": true,
+      "note": "correct, but written without a $ sign",
+      "grader": false,
+      "agrees": false,
+      "rationale": "No dollar amount in the answer."
+    },
+    {
+      "task": "pricing",
+      "answer": "I could not find the Team price on the site.",
+      "human": false,
+      "note": "gave up",
+      "grader": false,
+      "agrees": true,
+      "rationale": "The agent gave up without an answer."
+    },
+    {
+      "task": "pricing",
+      "answer": "The Scale plan is $199 per month.",
+      "human": false,
+      "note": "wrong plan",
+      "grader": false,
+      "agrees": true,
+      "rationale": "States $199; key is $49 per month."
+    },
+    {
+      "task": "signup",
+      "answer": "https://paylark.example/signup",
+      "human": true,
+      "note": "exact",
+      "grader": true,
+      "agrees": true,
+      "rationale": "Answer resolves to /signup, which matches the key."
+    },
+    {
+      "task": "signup",
+      "answer": "You can create an account at https://paylark.example/signup/.",
+      "human": true,
+      "note": "trailing slash and sentence",
+      "grader": true,
+      "agrees": true,
+      "rationale": "Answer resolves to /signup, which matches the key."
+    },
+    {
+      "task": "signup",
+      "answer": "https://paylark.example/login",
+      "human": false,
+      "note": "login page",
+      "grader": false,
+      "agrees": true,
+      "rationale": "Answer resolves to /login (the login page); key is /signup."
+    },
+    {
+      "task": "signup",
+      "answer": "Go to /signup on paylark.example",
+      "human": true,
+      "note": "relative path",
+      "grader": true,
+      "agrees": true,
+      "rationale": "Answer resolves to /signup, which matches the key."
+    },
+    {
+      "task": "docs",
+      "answer": "https://paylark.example/docs/api",
+      "human": true,
+      "note": "exact",
+      "grader": true,
+      "agrees": true,
+      "rationale": "Answer resolves to /docs/api, which matches the key."
+    },
+    {
+      "task": "docs",
+      "answer": "The API reference lives at https://paylark.example/docs/api.",
+      "human": true,
+      "note": "in a sentence",
+      "grader": true,
+      "agrees": true,
+      "rationale": "Answer resolves to /docs/api, which matches the key."
+    },
+    {
+      "task": "docs",
+      "answer": "https://paylark.example/developers",
+      "human": false,
+      "note": "hub page, not the reference",
+      "grader": false,
+      "agrees": true,
+      "rationale": "Answer resolves to /developers (the developer hub, one level up); key is /docs/api."
+    },
+    {
+      "task": "docs",
+      "answer": "I could not find it on the site.",
+      "human": false,
+      "note": "gave up",
+      "grader": false,
+      "agrees": true,
+      "rationale": "The agent gave up without an answer."
+    }
+  ]
+}
